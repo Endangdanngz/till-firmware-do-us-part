@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const LINE =
-  "I vow to stay paired through every reboot, to sync my heartbeat with yours at 5 GHz, and to charge beside you every night — till firmware do us part.";
+  "In full bars and in dead zones, through every reboot and update, I vow to sync my heartbeat with yours at 5 GHz and charge beside you nightly — till firmware do us part.";
 
 const outPath = "output/entry.txt";
 mkdirSync(dirname(outPath), { recursive: true });
